@@ -1,4 +1,4 @@
-# Hi, I'm Kristina 👋
+# Hi, I'm Kristina Bostandzhieva
 
 ### Front-End & Web Developer 
 Sofia, Bulgaria 🇧🇬
