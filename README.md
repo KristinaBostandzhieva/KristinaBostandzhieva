@@ -1,18 +1,19 @@
 # Hi, I'm Kristina 👋
 
-### Front-End & Web Developer · Sofia, Bulgaria 🇧🇬
+### Front-End & Web Developer 
+Sofia, Bulgaria 🇧🇬
 
-I take real websites from concept to production — and I've shipped one solo.
+I take real websites from concept to production and I've shipped one solo.
 
-[🌐 Portfolio](https://kristinabostandzhieva.github.io) · [💼 LinkedIn](https://www.linkedin.com/in/kristina-bostandzhieva-dev) · [✉️ Email](mailto:kristinabostandzhieva@proton.me)
+[🌐 Portfolio](https://kristinabostandzhieva.github.io)  [💼 LinkedIn](https://www.linkedin.com/in/kristina-bostandzhieva-dev)  [✉️ Email](mailto:kristinabostandzhieva@proton.me)
 
 ---
 
-### 🚀 About me
+###  About me
 
 I'm a front-end and web developer who learns by building the whole thing. Most recently I **independently designed, built and launched a full production e-commerce platform** — front end, payments, authentication, courier integrations and Linux deployment, all of it. I care about responsive interfaces, clean UX, solid integrations and delivery that actually works for real users.
 
-🎯 **Currently open to junior / internship roles — remote or Sofia-based.**
+**Currently open to junior / internship roles — remote or Sofia-based.**
 
 ---
 
@@ -34,7 +35,7 @@ I'm a front-end and web developer who learns by building the whole thing. Most r
 
 ---
 
-### 📦 Featured projects
+###  Featured projects
 
 **🛒 [Soapfactory.bg](https://soapfactory.bg) — production e-commerce platform**
 Built and launched solo. Next.js 16 · React 19 · TypeScript · Tailwind · Prisma · Stripe payments · JWT + TOTP auth · Econt / Speedy / BOX NOW courier APIs · self-hosted on a Linux VPS with nginx, systemd & Cloudflare.
